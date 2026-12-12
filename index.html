@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillMitra - Bridging Rural Skills & Opportunities</title>
+    
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#667eea">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="SkillMitra">
+    <meta name="description" content="Connecting Rural Skills with Local Opportunities">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/icon-32x32.png">
+    <link rel="apple-touch-icon" href="/icons/icon-192x192.png">
+    
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-hands-helping"></i>
+                <span>SkillMitra</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#workers" class="nav-link">Find Workers</a>
+                <a href="#post-job" class="nav-link">Post Job</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="admin.html" class="nav-link admin-link">Admin</a>
+                <button class="btn-primary" type="button" data-open-register>Join Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Connecting <span class="highlight">Rural Talent</span> with Local Opportunities</h1>
+                <p class="hero-subtitle">Find skilled workers in your village or showcase your skills to your community</p>
+                <div class="hero-buttons">
+                    <button class="btn-hero-primary" type="button" data-scroll-to="workers">
+                        <i class="fas fa-search"></i>
+                        Find Workers
+                    </button>
+                    <button class="btn-hero-secondary" type="button" data-open-register>
+                        <i class="fas fa-user-plus"></i>
+                        Join as Worker
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card">
+                    <i class="fas fa-tools"></i>
+                    <h4>Skilled Workers</h4>
+                    <p>Plumbers, Electricians, Tailors</p>
+                </div>
+                <div class="floating-card">
+                    <i class="fas fa-briefcase"></i>
+                    <h4>Job Opportunities</h4>
+                    <p>Local employment</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">How SkillMitra Works</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h3>Create Profile</h3>
+                    <p>Showcase your skills, experience, and location to your local community</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-search-location"></i>
+                    </div>
+                    <h3>Find Locally</h3>
+                    <p>Discover skilled workers in your village or nearby areas</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Connect Directly</h3>
+                    <p>Contact workers directly and get your work done quickly</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Worker Listings -->
+    <section id="workers" class="workers-section">
+        <div class="container">
+            <h2 class="section-title">Featured Skilled Workers</h2>
+            
+            <!-- Search Bar -->
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search skills (plumbing, tailoring, carpentry...)">
+                    <button class="search-btn">Search</button>
+                </div>
+            </div>
+
+            <!-- Workers Grid -->
+            <div class="workers-grid" id="workersGrid">
+                <!-- Workers will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Posting -->
+    <section id="post-job" class="post-job-section">
+        <div class="container">
+            <h2 class="section-title">Post a Local Job</h2>
+            <form id="jobForm" class="job-form">
+                <div class="form-group">
+                    <label for="jobTitle">Job Title</label>
+                    <input id="jobTitle" name="title" type="text" placeholder="e.g., Fix kitchen tap" required>
+                </div>
+                <div class="form-group">
+                    <label for="jobDescription">Description</label>
+                    <textarea id="jobDescription" name="description" rows="4" placeholder="Describe the work required" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="jobLocation">Location</label>
+                    <input id="jobLocation" name="location" type="text" placeholder="Village or town" required>
+                </div>
+                <div class="form-group">
+                    <label for="jobBudget">Budget (₹)</label>
+                    <input id="jobBudget" name="budget" type="number" min="0" placeholder="Expected budget" required>
+                </div>
+                <div class="form-group">
+                    <label for="jobClient">Your Name</label>
+                    <input id="jobClient" name="clientName" type="text" placeholder="Full name" required>
+                </div>
+                <button type="submit" class="btn-primary"><i class="fas fa-briefcase"></i> Post Job</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about-section">
+        <div class="container about-content">
+            <h2 class="section-title">About SkillMitra</h2>
+            <p>SkillMitra helps local workers and households connect directly, making nearby skills easier to find and opportunities easier to share.</p>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="currentYear"></span> SkillMitra. Connecting rural talent with opportunity.</p>
+        </div>
+    </footer>
+
+    <!-- Registration Modal -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Join SkillMitra</h2>
+            <form class="register-form">
+                <div class="form-group">
+                    <label for="registerName">Full Name</label>
+                    <input id="registerName" name="name" type="text" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerEmail">Email</label>
+                    <input id="registerEmail" name="email" type="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerPhone">Phone Number</label>
+                    <input id="registerPhone" name="phone" type="tel" placeholder="Enter your phone number" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerLocation">Village/Town</label>
+                    <input id="registerLocation" name="location" type="text" placeholder="Enter your location" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerType">I am a:</label>
+                    <select id="registerType" name="userType">
+                        <option value="worker">Skilled Worker</option>
+                        <option value="client">Looking for Workers</option>
+                    </select>
+                </div>
+                <div class="form-group" id="skillsGroup">
+                    <label for="registerSkills">Your Skills</label>
+                    <input id="registerSkills" name="skills" type="text" placeholder="e.g., Plumbing, Tailoring, Carpentry">
+                </div>
+                <button type="submit" class="btn-primary">Join Now</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
