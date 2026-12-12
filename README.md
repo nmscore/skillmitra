@@ -2,6 +2,9 @@
 
 A comprehensive web application that connects rural skills with local opportunities, built with modern web technologies and advanced features.
 
+Website is running live at:
+https://nmscore.github.io/skillmitra/
+
 ## 🌟 Features
 
 ### ✅ Implemented Features
